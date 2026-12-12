@@ -1,0 +1,28 @@
+{
+    "name": "nwidart/lamaran",
+    "description": "Modul manajemen lamaran dan upload CV JobFinder",
+    "authors": [
+        {
+            "name": "Developer JobFinder",
+            "email": "admin@jobfinder.test"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {}
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Lamaran\\": "app/",
+            "Modules\\Lamaran\\Database\\Factories\\": "database/factories/",
+            "Modules\\Lamaran\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Lamaran\\Tests\\": "tests/"
+        }
+    }
+}
